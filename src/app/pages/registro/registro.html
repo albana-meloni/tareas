@@ -1,0 +1,68 @@
+<div
+  class="w-125 border border-black px-7.5 py-10 bg-white [box-shadow:8px_8px_0px_#000] relative rounded-xl before:content-[''] before:absolute before:top-1.5 before:left-1.5 before:-right-1.5 before:-bottom-1.5 before:border before:border-black before:-z-10 before:rounded-xl"
+>
+  <h1 class="text-black mb-7.5 text-[28px] font-bold text-center">REGISTRO</h1>
+
+  <form action="/bienvenida">
+    <div class="mb-5 relative">
+      <label for="email" class="block mb-2 font-bold text-black">CORREO</label>
+      <input
+        type="email"
+        id="email"
+        placeholder="tu@email.com"
+        required
+        class="w-full px-3.75 py-3 border-2 border-black bg-white text-base outline-none transition-all duration-300 focus:[box-shadow:4px_4px_0px_#000]"
+      />
+    </div>
+
+    <div class="mb-5 relative">
+      <label for="password" class="block mb-2 font-bold text-black">CONTRASEÑA</label>
+      <input
+        type="password"
+        id="password"
+        placeholder="••••••••"
+        required
+        class="w-full px-3.75 py-3 border-2 border-black bg-white text-base outline-none transition-all duration-300 focus:[box-shadow:4px_4px_0px_#000]"
+      />
+    </div>
+
+    <button
+      type="submit"
+      class="w-full py-3 bg-[#FF5E5B] text-white border-2 border-black text-base font-bold cursor-pointer mt-2.5 transition-all duration-300 hover:[box-shadow:4px_4px_0px_#000] hover:-translate-x-0.5 hover:-translate-y-0.5"
+    >
+      REGISTRARSE
+    </button>
+  </form>
+
+  <div
+    class="flex items-center my-6.25 text-black font-bold before:content-[''] before:flex-1 before:border-b-2 before:border-black before:mx-2.5 after:content-[''] after:flex-1 after:border-b-2 after:border-black after:mx-2.5"
+  >
+    O
+  </div>
+
+  <div class="flex justify-center gap-3.75">
+    <div
+      class="w-12.5 h-12.5 border-2 border-black flex justify-center items-center cursor-pointer transition-all duration-300 hover:[box-shadow:4px_4px_0px_#000] hover:-translate-x-0.5 hover:-translate-y-0.5"
+      routerLink="/google"
+    >
+      G
+    </div>
+    <div
+      class="w-12.5 h-12.5 border-2 border-black flex justify-center items-center cursor-pointer transition-all duration-300 hover:[box-shadow:4px_4px_0px_#000] hover:-translate-x-0.5 hover:-translate-y-0.5"
+      routerLink="/facebook"
+    >
+      F
+    </div>
+    <div
+      class="w-12.5 h-12.5 border-2 border-black flex justify-center items-center cursor-pointer transition-all duration-300 hover:[box-shadow:4px_4px_0px_#000] hover:-translate-x-0.5 hover:-translate-y-0.5"
+      routerLink="/x"
+    >
+      X
+    </div>
+  </div>
+
+  <div class="text-center mt-5 text-black">
+    ¿Ya tienes una cuenta?
+    <button routerLink="/login" class="text-black font-bold underline cursor-pointer">Inicia sesión</button>
+  </div>
+</div>
